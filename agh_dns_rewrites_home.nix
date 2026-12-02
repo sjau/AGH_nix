@@ -25,6 +25,8 @@
         {   domain = "jetkvm";
             answer = "10.10.10.6";
             enabled = true; }
+        {   domain = "k";
+            anwer = "10.10.10.7";
         {   domain = "mail.jus-law.ch";
             answer = "10.10.10.5";
             enabled = true; }
